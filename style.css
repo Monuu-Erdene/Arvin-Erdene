@@ -1,0 +1,19 @@
+.parent{
+    height: 100vh;
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+
+}
+
+.child{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
